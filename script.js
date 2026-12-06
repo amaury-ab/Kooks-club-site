@@ -1,5 +1,17 @@
 // Kooks Club — interactions
 
+// 0. MAQUETTE NON VALIDÉE : bandeau « non officiel » + pas d'indexation Google.
+//    Supprimer ce bloc quand le Kooks Club a validé le site.
+(function () {
+  const meta = document.createElement('meta');
+  meta.name = 'robots'; meta.content = 'noindex, nofollow';
+  document.head.appendChild(meta);
+  const p = document.createElement('p');
+  p.innerHTML = 'Proposition de site pour le Kooks Club, non officielle. Horaires à jour sur <a href="https://www.instagram.com/kooksclubhendaye/" target="_blank" rel="noopener" style="color:inherit">leur Instagram</a>.';
+  p.style.cssText = 'position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:60;width:max-content;max-width:calc(100% - 32px);background:#17191c;color:#fff;font-size:13px;line-height:1.4;padding:8px 16px;border-radius:99px;text-align:center;';
+  document.body.appendChild(p);
+})();
+
 // 1. Le mot-symbole recule au scroll et laisse apparaître le comptoir.
 (function () {
   const hero = document.querySelector('.hero');
