@@ -28,11 +28,11 @@
 
 <main id="contenu">
 
-  <!-- HERO : le mot-symbole peint sur le mur, qui recule au scroll et laisse place au comptoir -->
+  <!-- HERO : le mot-symbole peint sur le mur, qui recule au scroll et laisse place à la devanture -->
   <section class="hero" id="top" aria-label="Kooks Club">
     <div class="hero-sticky">
-      <figure class="hero-photo ph ph--marble" data-label="Photo : le comptoir et la machine rose">
-        <img src="photos/comptoir.jpg" alt="Le comptoir du Kooks Club avec sa machine à café rose" onerror="this.remove()">
+      <figure class="hero-photo ph ph--marble" data-label="Photo : la devanture">
+        <img src="photos/devanture.jpg" alt="La terrasse du Kooks Club, ses tables bleues sur les tomettes et le logo rose peint sur le mur" onerror="this.remove()">
       </figure>
       <div class="hero-wall">
         <p class="hero-place">Hendaye</p>
@@ -57,27 +57,24 @@
       <p>Un café de spécialité torréfié à Bordeaux par Piha, servi avec ou sans lait végétal. À boire au comptoir, en terrasse ou en sortant de l'eau.</p>
     </div>
     <div class="bento">
-      <figure class="ph ph--pink tile-a" data-label="Photo : un flat white sur le comptoir">
-        <img src="photos/cafe.jpg" alt="Un café servi au Kooks Club" onerror="this.remove()">
+      <figure class="ph ph--pink tile-a" data-label="Photo : un latte et un cookie">
+        <img src="photos/cafe.jpg" alt="Un latte, un espresso, un cookie et un muffin sur une table de la terrasse" onerror="this.remove()">
       </figure>
       <div class="tile-b fact">
         <p class="fact-big">Piha</p>
         <p>Café de spécialité, torréfié à Bordeaux.</p>
       </div>
       <div class="tile-c fact fact--navy">
-        <p class="fact-big">Lait végétal</p>
-        <p>Avoine, pistache… sur toutes les boissons.</p>
+        <p class="fact-big">Lait d'avoine</p>
+        <p>Sur toutes les boissons, pour 0,50 € de plus.</p>
       </div>
-      <figure class="ph ph--tile tile-d" data-label="Photo : la terrasse">
-        <img src="photos/terrasse.jpg" alt="La terrasse du Kooks Club" onerror="this.remove()">
-      </figure>
     </div>
   </section>
 
   <!-- LA FRIPERIE -->
   <section class="chapter chapter--split" id="friperie">
     <figure class="ph ph--navy split-photo" data-label="Photo : les portants de la friperie">
-      <img src="photos/friperie.jpg" alt="Les portants de vêtements vintage du Kooks Club" onerror="this.remove()">
+      <img src="photos/devanture.jpg" class="crop-portant" alt="Le portant de chemises vintage et les casquettes, vus depuis l'entrée" onerror="this.remove()">
     </figure>
     <div class="split-text">
       <h2>La friperie</h2>
@@ -92,50 +89,73 @@
     <div class="ardoise-inner">
       <h2>À l'ardoise</h2>
       <p class="ardoise-intro">Ce qu'on sert en ce moment. La carte bouge avec les saisons.</p>
+      <div class="ardoise-grid">
       <div class="ardoise-cols">
         <div>
-          <h3>Chaud</h3>
+          <h3>Boissons chaudes</h3>
           <ul>
-            <li>Espresso</li>
-            <li>Flat white</li>
-            <li>Cappuccino</li>
-            <li>Chaï latte</li>
-            <li>Thés La Diplomate</li>
+            <li><span>Expresso</span><span class="prix">1,50</span></li>
+            <li><span>Allongé</span><span class="prix">1,50</span></li>
+            <li><span>Noisette</span><span class="prix">1,80</span></li>
+            <li><span>Double expresso</span><span class="prix">2,60</span></li>
+            <li><span>Long black</span><span class="prix">3,50</span></li>
+            <li><span>Cappuccino</span><span class="prix">3,50</span></li>
+            <li><span>Flat white</span><span class="prix">4,00</span></li>
+            <li><span>Latte</span><span class="prix">4,00</span></li>
+            <li><span>Mocaccino</span><span class="prix">4,00</span></li>
+            <li><span>Chaï</span><span class="prix">4,00</span></li>
+            <li><span>Matcha</span><span class="prix">4,00</span></li>
+            <li><span>Chocolat</span><span class="prix">4,00</span></li>
+            <li><span>Thé La Diplomate</span><span class="prix">4,00</span></li>
+            <li><span>Lait d'avoine</span><span class="prix">+0,50</span></li>
           </ul>
         </div>
         <div>
-          <h3>Frais</h3>
+          <h3>Boissons fraîches</h3>
           <ul>
-            <li>Iced latte</li>
-            <li>Citronnade minute</li>
-            <li>Kombucha</li>
-            <li>Ginger beer</li>
-            <li>Jus pressés</li>
+            <li><span>Eau</span><span class="prix">2,00</span></li>
+            <li><span>Sirop artisanal</span><span class="prix">2,50</span></li>
+            <li><span>Eau gazeuse</span><span class="prix">3,00</span></li>
+            <li><span>Limonade</span><span class="prix">3,00</span></li>
+            <li><span>Cola</span><span class="prix">3,00</span></li>
+            <li><span>Diabolo</span><span class="prix">3,50</span></li>
+            <li><span>Thé glacé</span><span class="prix">4,00</span></li>
+            <li><span>Citronnade</span><span class="prix">4,00</span></li>
+            <li><span>Jus de fruits</span><span class="prix">4,00</span></li>
+            <li><span>Ginger beer</span><span class="prix">4,50</span></li>
+            <li><span>Kombucha</span><span class="prix">5,00</span></li>
           </ul>
         </div>
         <div>
-          <h3>À manger</h3>
+          <h3>Miam</h3>
           <ul>
-            <li>Cookies moelleux</li>
-            <li>Cake au citron</li>
-            <li>Gâteau du jour</li>
-            <li>Pies salées</li>
+            <li><span>Cookie maison</span><span class="prix">2,50</span></li>
+            <li><span>Cake maison</span><span class="prix">3,50</span></li>
+            <li><span>Tartines</span><span class="prix">4,00</span></li>
+            <li><span>Granola bowl</span><span class="prix">6,50</span></li>
+            <li><span>Tourte salée Ozi Pies, salade ou chips</span><span class="prix">8,50</span></li>
+            <li><span>La même, avec une bière La Superbe</span><span class="prix">12,00</span></li>
           </ul>
         </div>
       </div>
-      <p class="ardoise-note">Prix sur place. Tout est fait maison, sauf les pies.</p>
+      <figure class="ph ph--tile ardoise-photo" data-label="Photo : l'ardoise du comptoir">
+        <img src="photos/ardoise.jpg" alt="Les ardoises du comptoir avec les prix écrits en lettres colorées" onerror="this.remove()">
+      </figure>
+      </div>
+      <p class="ardoise-note">Prix en euros, relevés au comptoir. Cookies, cakes et granola faits maison ; tourtes de Ozi Pies, à Hossegor.</p>
     </div>
   </section>
 
   <!-- RENDEZ-VOUS -->
   <section class="events">
     <div class="events-text">
-      <h2>Les dimanches brunch</h2>
-      <p>Régulièrement, le Kooks invite un ou une cheffe pour un brunch du dimanche. Les dates sont annoncées sur Instagram et à l'ardoise devant la porte.</p>
+      <h2>La formule du matin</h2>
+      <p class="events-price"><span>8 €</span> une boisson chaude, des tartines et un jus.</p>
+      <p>Et certains dimanches, le Kooks invite un ou une cheffe pour un brunch. Les dates sont annoncées sur Instagram et à l'ardoise devant la porte.</p>
       <a class="btn btn--pink" href="#reserver">Réserver pour le prochain brunch</a>
     </div>
-    <figure class="ph ph--tile events-photo" data-label="Photo : l'ardoise « Brunch » devant l'entrée">
-      <img src="photos/brunch.jpg" alt="L'ardoise annonçant un brunch devant le Kooks Club" onerror="this.remove()">
+    <figure class="ph ph--tile events-photo" data-label="Photo : la carte">
+      <img src="photos/carte.jpg" alt="La carte du Kooks Club tenue devant la terrasse, avenue des Mimosas" onerror="this.remove()">
     </figure>
   </section>
 
